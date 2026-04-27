@@ -1,0 +1,22 @@
+import 'package:flutter/material.dart';
+
+const Color red = Color(0xFFFF6B6B);
+const Color redBg = Color(0xFF3A1B27);
+const Color redText = Color(0xFFFFB4B4);
+const Color amber = Color(0xFFFFC857);
+const Color amberBg = Color(0xFF3C3217);
+const Color amberText = Color(0xFFFFE4A6);
+const Color blue = Color(0xFF5BC0FF);
+const Color blueBg = Color(0xFF1B334B);
+const Color blueText = Color(0xFFB7E6FF);
+const Color green = Color(0xFF7DE38D);
+const Color greenBg = Color(0xFF1E3A2B);
+const Color greenText = Color(0xFFC4F7CB);
+const Color teal = Color(0xFF14D2E6);
+const Color tealBg = Color(0xFF12394A);
+const Color tealText = Color(0xFFB4F2F8);
+const Color grayBg = Color(0xFF163A59);
+const Color grayText = Color(0xFFB4C8DC);
+const Color textPrimary = Color(0xFFEAF3FF);
+const Color textSecondary = Color(0xFFB4C8DC);
+const Color pageBg = Color(0xFF07182A);

@@ -1,0 +1,23 @@
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Flutter/Dart generated files
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+pubspec_overrides.yaml
+
+# Module host app directories (generated)
+.android/
+.ios/
+
+# IDE / editor files
+.idea/
+.vscode/
+*.iml
+
+# OS / logs
+*.log
+flutter_*.log
