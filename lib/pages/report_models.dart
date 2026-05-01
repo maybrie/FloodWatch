@@ -269,10 +269,15 @@ class ReportRepository {
     }
 
     try {
+      // Limit to reports from the last 7 days and max 200 records to reduce bandwidth
+      final DateTime sevenDaysAgo = DateTime.now().toUtc().subtract(const Duration(days: 7));
+      
       final List<dynamic> rows = await client
           .from(_reportsTable)
           .select('id, username, name, address, level, image_path, image_base64, created_at')
-          .order('created_at', ascending: false);
+          .gte('created_at', sevenDaysAgo.toIso8601String())
+          .order('created_at', ascending: false)
+          .limit(200);
 
       final List<ReportEntry> reports = <ReportEntry>[];
       for (final dynamic row in rows) {

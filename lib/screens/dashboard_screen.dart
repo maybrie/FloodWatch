@@ -90,7 +90,7 @@ class _AdminDashboardScreenState extends State<AdminDashboardScreen>
 
     _clockText.value = _formatTime(DateTime.now());
     _loadReports();
-    _reportRefreshTimer = Timer.periodic(const Duration(seconds: 8), (_) {
+    _reportRefreshTimer = Timer.periodic(const Duration(seconds: 30), (_) {
       _loadReports();
     });
     _clockTimer = Timer.periodic(const Duration(seconds: 1), (Timer _) {

@@ -126,7 +126,7 @@ class _ReportPageState extends State<ReportPage> {
 
   void _startLiveFeedRefresh() {
     _feedRefreshTimer?.cancel();
-    _feedRefreshTimer = Timer.periodic(const Duration(seconds: 8), (_) {
+    _feedRefreshTimer = Timer.periodic(const Duration(seconds: 30), (_) {
       _loadReports();
     });
   }
